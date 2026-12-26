@@ -1,3 +1,4 @@
+---
 layout: home
 
 hero:
@@ -28,3 +29,4 @@ features:
     details: useEditor、usePreview、useToolbar、useShortcuts、useTheme、useScrollSync 等逻辑全部抽离，组件只负责视图。
   - title: 面向扩展
     details: MarkeditPlugin 提供 setupMarkdownIt、transformHtml、onBlocksChange、onBlockMount、editorExtensions 等钩子。
+---
