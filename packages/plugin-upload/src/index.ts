@@ -1,6 +1,6 @@
 import { StateEffect, StateField, type Extension } from '@codemirror/state'
 import { Decoration, EditorView, WidgetType } from '@codemirror/view'
-import type { MarkeditPlugin } from 'markedit'
+import type { MarkeditPlugin } from '@markedits/markedit'
 
 export interface UploadContext {
   /** Report upload progress from 0 to 100. */

@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/markeditdev/markedit/actions/workflows/ci.yml/badge.svg)](https://github.com/markeditdev/markedit/actions/workflows/ci.yml)
 [![Deploy Docs](https://github.com/markeditdev/markedit/actions/workflows/deploy-docs.yml/badge.svg)](https://github.com/markeditdev/markedit/actions/workflows/deploy-docs.yml)
-[![npm markedit](https://img.shields.io/npm/v/markedit.svg)](https://www.npmjs.com/package/markedit)
+[![npm @markedits/markedit](https://img.shields.io/npm/v/@markedits/markedit.svg)](https://www.npmjs.com/package/@markedits/markedit)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Vue 3 Markdown editor built on **CodeMirror 6**, **markdown-it**, **Pinia** and **CSS variables**.  
@@ -43,7 +43,7 @@ npm run docs:build    # 输出到 docs/.vitepress/dist
 环境要求：Node.js >= 20.19、Vue >= 3.4、Pinia ^2.1 或 ^3。
 
 ```bash
-npm install markedit pinia vue
+npm install @markedits/markedit pinia vue
 ```
 
 ```ts
@@ -58,8 +58,8 @@ createApp(App).use(createPinia()).mount('#app')
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { MarkdownEditor } from 'markedit'
-import 'markedit/style.css'
+import { MarkdownEditor } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 import { gfmPlugin } from '@markedits/plugin-gfm'
 import { highlightPlugin } from '@markedits/plugin-highlight'
 
@@ -76,8 +76,8 @@ const plugins = [gfmPlugin(), highlightPlugin()]
 
 ```vue
 <script setup lang="ts">
-import { MdPreview } from 'markedit'
-import 'markedit/style.css'
+import { MdPreview } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 </script>
 
 <template>
@@ -116,7 +116,7 @@ npm run dev      # 启动 playground: http://127.0.0.1:5173
 ## 目录结构
 
 ```
-packages/markedit/               主包（npm 包名：markedit，无 scope）
+packages/markedit/               主包（npm 包名：@markedits/markedit，scope @markedits）
   src/
     components/
       MarkdownEditor.vue         完整编辑器：工具栏 + 编辑区 + 预览区，提供增量编辑通道
@@ -180,8 +180,8 @@ playground 支持 URL 参数：`?lines=1000|5000|10000`、`?worker=0`、`?plugin
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { MarkdownEditor } from 'markedit'
-import 'markedit/style.css'
+import { MarkdownEditor } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 
 const markdown = ref('# Hello markedit')
 </script>
@@ -218,8 +218,8 @@ createApp(App).use(createPinia()).mount('#app')
 
 ```vue
 <script setup lang="ts">
-import { MdPreview } from 'markedit'
-import 'markedit/style.css'
+import { MdPreview } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 </script>
 
 <template>
@@ -246,15 +246,15 @@ import 'markedit/style.css'
 每个插件都是独立 npm 包，按需安装与引入；未引入的插件不会进入产物（`sideEffects: false`，tsup 开启 `treeshake`）：
 
 ```bash
-npm install markedit @markedits/plugin-gfm @markedits/plugin-highlight \
+npm install @markedits/markedit @markedits/plugin-gfm @markedits/plugin-highlight \
   @markedits/plugin-math @markedits/plugin-mermaid @markedits/plugin-upload @markedits/plugin-toc
 ```
 
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { MarkdownEditor } from 'markedit'
-import 'markedit/style.css'
+import { MarkdownEditor } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 import 'katex/dist/katex.min.css'
 import { gfmPlugin } from '@markedits/plugin-gfm'
 import { highlightPlugin } from '@markedits/plugin-highlight'
@@ -401,7 +401,7 @@ markedit 在对比中的差异化重点：
 主题全部由 `--mk-*` CSS 变量驱动，挂在 `data-markedit-theme="light|dark"` 属性上：
 
 ```ts
-import { useTheme } from 'markedit'
+import { useTheme } from '@markedits/markedit'
 
 const { mode, resolved, setMode, toggle } = useTheme()
 setMode('auto')   // 'light' | 'dark' | 'auto'，会写入 localStorage
@@ -507,7 +507,7 @@ const plugins = [
 - `exports`：`.` 下同时提供 `types`、`import`（ESM）与 `require`（CJS），并导出 `./package.json`；
 - `main` / `module` / `types` 三字段兼容旧解析器；
 - `files` 只发布 `dist` 与 `README.md`，`sideEffects` 为 `false`（主包为 CSS 例外）；
-- 插件以 `peerDependencies` 声明 `markedit: ">=0.1.0 <1.0.0"`（不写死版本），并对用到的 CodeMirror / Vue / markdown-it 声明所需 peer 范围；
+- 插件以 `peerDependencies` 声明 `@markedits/markedit: ">=0.1.0 <1.0.0"`（不写死版本），并对用到的 CodeMirror / Vue / markdown-it 声明所需 peer 范围；
 - 作用域包的 `publishConfig.access` 为 `public`。
 
 发布流程：
@@ -527,7 +527,7 @@ npm run release
 # 作用域包首次发布也可以手动指定 public：
 npm publish -w @markedits/plugin-gfm --access public
 # 主包直接发布：
-npm publish -w markedit
+npm publish -w @markedits/markedit
 ```
 
 `@markedits/*` 是作用域包，首次发布若未依赖 `publishConfig.access: public`，npm 会按私有包处理而报错，因此需要 `npm publish --access public`（或确保包内已写明 `publishConfig.access`，两者都在本仓库中配置）。

@@ -1,5 +1,5 @@
 import { ref, shallowRef, type Ref, type ShallowRef } from 'vue'
-import type { MarkeditPlugin, PreviewBlock, PreviewContext, ScrollMetrics } from 'markedit'
+import type { MarkeditPlugin, PreviewBlock, PreviewContext, ScrollMetrics } from '@markedits/markedit'
 
 export interface TocItem {
   /** Heading element id assigned inside the preview. */

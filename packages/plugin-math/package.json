@@ -34,7 +34,7 @@
     "test": "vitest run"
   },
   "peerDependencies": {
-    "markedit": ">=0.1.0 <1.0.0"
+    "@markedits/markedit": ">=0.1.0 <1.0.0"
   },
   "dependencies": {
     "katex": "^0.19.2"
@@ -43,7 +43,7 @@
     "@types/katex": "^0.16.7",
     "happy-dom": "^21.0.4",
     "katex": "^0.19.2",
-    "markedit": "0.1.0",
+    "@markedits/markedit": "0.1.0",
     "tsup": "^9.0.0",
     "typescript": "^5.9.0",
     "vitest": "^5.1.2"

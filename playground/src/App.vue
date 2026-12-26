@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
-import { MarkdownEditor, useMarkeditStore, useTheme } from 'markedit'
-import type { MarkeditPlugin, ThemeMode } from 'markedit'
+import { MarkdownEditor, useMarkeditStore, useTheme } from '@markedits/markedit'
+import type { MarkeditPlugin, ThemeMode } from '@markedits/markedit'
 import { gfmPlugin } from '@markedits/plugin-gfm'
 import { highlightPlugin } from '@markedits/plugin-highlight'
 import { mathPlugin } from '@markedits/plugin-math'

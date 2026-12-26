@@ -10,18 +10,18 @@ GitHub Flavored Markdown support for [`markedit`](../../packages/markedit). Tree
 ## Install
 
 ```bash
-npm install markedit @markedits/plugin-gfm
+npm install @markedits/markedit @markedits/plugin-gfm
 ```
 
-`markedit` and `markdown-it` (v14) are peer dependencies.
+`@markedits/markedit` and `markdown-it` (v14) are peer dependencies.
 
 ## Usage
 
 ```vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { gfmPlugin } from '@markedits/plugin-gfm'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const plugins = [gfmPlugin()]
 </script>

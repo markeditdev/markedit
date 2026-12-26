@@ -11,7 +11,7 @@
 ## 安装
 
 ```bash
-npm install markedit pinia vue
+npm install @markedits/markedit pinia vue
 ```
 
 按需安装插件（每个插件都是独立的 npm 包）：
@@ -37,8 +37,8 @@ createApp(App).use(createPinia()).mount('#app')
 <!-- App.vue -->
 <script setup lang="ts">
 import { ref } from 'vue'
-import { MarkdownEditor } from 'markedit'
-import 'markedit/style.css'
+import { MarkdownEditor } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 
 const markdown = ref('# Hello markedit\n\n开始写作吧。')
 </script>
@@ -53,8 +53,8 @@ const markdown = ref('# Hello markedit\n\n开始写作吧。')
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { MarkdownEditor } from 'markedit'
-import 'markedit/style.css'
+import { MarkdownEditor } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 import 'katex/dist/katex.min.css'
 import { gfmPlugin } from '@markedits/plugin-gfm'
 import { highlightPlugin } from '@markedits/plugin-highlight'
@@ -76,8 +76,8 @@ const plugins = [gfmPlugin(), highlightPlugin(), mathPlugin(), mermaidPlugin()]
 
 ```vue
 <script setup lang="ts">
-import { MdPreview } from 'markedit'
-import 'markedit/style.css'
+import { MdPreview } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 </script>
 
 <template>

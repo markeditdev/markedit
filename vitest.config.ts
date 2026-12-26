@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [vue()],
   resolve: {
     alias: {
-      markedit: fileURLToPath(new URL('./packages/markedit/src/index.ts', import.meta.url)),
+      '@markedits/markedit': fileURLToPath(new URL('./packages/markedit/src/index.ts', import.meta.url)),
     },
   },
   test: {

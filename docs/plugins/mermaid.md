@@ -12,7 +12,7 @@
 ## 安装
 
 ```bash
-npm install markedit @markedits/plugin-mermaid
+npm install @markedits/markedit @markedits/plugin-mermaid
 ```
 
 `mermaid` 是该包的依赖，打包器会把它拆分为按需加载的异步 chunk。
@@ -21,9 +21,9 @@ npm install markedit @markedits/plugin-mermaid
 
 ````vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { mermaidPlugin } from '@markedits/plugin-mermaid'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const markdown = `# Diagram
 

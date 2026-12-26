@@ -1,6 +1,6 @@
 import MarkdownIt from 'markdown-it'
 import taskLists from 'markdown-it-task-lists'
-import type { MarkeditPlugin, PreviewBlock } from 'markedit'
+import type { MarkeditPlugin, PreviewBlock } from '@markedits/markedit'
 
 export interface GfmPluginOptions {
   /** Render `[ ]` / `[x]` list items as checkboxes (default `true`). */

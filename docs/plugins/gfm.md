@@ -10,18 +10,18 @@ GitHub Flavored Markdown 扩展，保持 markedit 的 Worker 渲染路径。
 ## 安装
 
 ```bash
-npm install markedit @markedits/plugin-gfm
+npm install @markedits/markedit @markedits/plugin-gfm
 ```
 
-`markedit` 与 `markdown-it`（v14）是 peer 依赖。
+`@markedits/markedit` 与 `markdown-it`（v14）是 peer 依赖。
 
 ## 用法
 
 ```vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { gfmPlugin } from '@markedits/plugin-gfm'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const plugins = [gfmPlugin()]
 </script>

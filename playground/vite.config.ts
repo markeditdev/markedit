@@ -10,7 +10,7 @@ export default defineConfig({
   resolve: {
     alias: [
       {
-        find: /^markedit$/,
+        find: /^@markedits\/markedit$/,
         replacement: fileURLToPath(new URL('../packages/markedit/src/index.ts', import.meta.url)),
       },
       { find: /^@markedits\/plugin-gfm$/, replacement: plugin('gfm') },

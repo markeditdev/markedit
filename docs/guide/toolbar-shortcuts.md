@@ -15,7 +15,7 @@
 
 ```vue
 <script setup lang="ts">
-import { MarkdownToolbar, useEditor, useToolbar } from 'markedit'
+import { MarkdownToolbar, useEditor, useToolbar } from '@markedits/markedit'
 
 const editor = useEditor()
 const { actions, groups, active, execute } = useToolbar(editor)
@@ -50,7 +50,7 @@ const { actions, groups, active, execute } = useToolbar(editor)
 `useShortcuts` 接收与 `useToolbar` 相同的 `editor` 与可选 `toolbar`，通过 `bindings` 追加或覆盖绑定：
 
 ```ts
-import { useShortcuts } from 'markedit'
+import { useShortcuts } from '@markedits/markedit'
 
 useShortcuts({
   editor,

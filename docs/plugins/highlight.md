@@ -12,18 +12,18 @@
 ## 安装
 
 ```bash
-npm install markedit @markedits/plugin-highlight
+npm install @markedits/markedit @markedits/plugin-highlight
 ```
 
-`shiki`、`@shikijs/markdown-it` 与 `markdown-it-async` 是插件的依赖；`markedit` 与 `markdown-it` 是 peer 依赖。
+`shiki`、`@shikijs/markdown-it` 与 `markdown-it-async` 是插件的依赖；`@markedits/markedit` 与 `markdown-it` 是 peer 依赖。
 
 ## 用法（推荐：懒加载 + Worker 兼容）
 
 ```vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { highlightPlugin } from '@markedits/plugin-highlight'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const plugins = [highlightPlugin()]
 </script>

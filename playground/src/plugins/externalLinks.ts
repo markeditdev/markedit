@@ -1,4 +1,4 @@
-import type { MarkeditPlugin } from 'markedit'
+import type { MarkeditPlugin } from '@markedits/markedit'
 
 /**
  * Example plugin: opens external links in a new tab and adds `rel="noopener"`.

@@ -3,7 +3,7 @@
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "markedit": ["../markedit/dist/index.d.ts"]
+      "@markedits/markedit": ["../markedit/dist/index.d.ts"]
     }
   },
   "include": ["src/**/*.ts", "test/**/*.ts"]

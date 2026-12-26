@@ -9,9 +9,9 @@ markedit 导出三个视图组件：`MarkdownEditor`、`MdPreview` 与 `Markdown
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { MarkdownEditor } from 'markedit'
-import type { MarkeditPlugin } from 'markedit'
-import 'markedit/style.css'
+import { MarkdownEditor } from '@markedits/markedit'
+import type { MarkeditPlugin } from '@markedits/markedit'
+import '@markedits/markedit/style.css'
 
 const markdown = ref('# Hello')
 const plugins: MarkeditPlugin[] = []
@@ -69,9 +69,9 @@ const editor = editorRef.value?.editor // useEditor 返回值
 
 ```vue
 <script setup lang="ts">
-import { MdPreview } from 'markedit'
+import { MdPreview } from '@markedits/markedit'
 import { highlightPlugin } from '@markedits/plugin-highlight'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const plugins = [highlightPlugin()]
 </script>
@@ -110,7 +110,7 @@ const plugins = [highlightPlugin()]
 ```vue
 <script setup lang="ts">
 import { onMounted } from 'vue'
-import { useEditor } from 'markedit'
+import { useEditor } from '@markedits/markedit'
 
 const editor = useEditor({
   initialValue: '# Custom layout',

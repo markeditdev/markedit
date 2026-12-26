@@ -17,16 +17,16 @@ Drag-and-drop / paste upload plugin for [`markedit`](../../packages/markedit).
 ## Install
 
 ```bash
-npm install markedit @markedits/plugin-upload
+npm install @markedits/markedit @markedits/plugin-upload
 ```
 
 ## Usage
 
 ```vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { createXhrUploader, uploadPlugin } from '@markedits/plugin-upload'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const uploader = createXhrUploader({
   url: 'https://api.example.com/upload',

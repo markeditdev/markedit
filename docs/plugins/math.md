@@ -12,7 +12,7 @@
 ## 安装
 
 ```bash
-npm install markedit @markedits/plugin-math
+npm install @markedits/markedit @markedits/plugin-math
 ```
 
 ## 样式
@@ -27,9 +27,9 @@ import 'katex/dist/katex.min.css'
 
 ```vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { mathPlugin } from '@markedits/plugin-math'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 import 'katex/dist/katex.min.css'
 
 const markdown = '# Math\n\nEuler: $e^{i\\pi}+1=0$\n\n$$\\int_0^1 x^2\\,dx = \\frac{1}{3}$$'

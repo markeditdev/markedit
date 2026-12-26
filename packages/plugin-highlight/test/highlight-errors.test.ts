@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import type { BlockMountContext, PreviewBlock } from 'markedit'
+import type { BlockMountContext, PreviewBlock } from '@markedits/markedit'
 
 vi.mock('@shikijs/markdown-it/core', () => ({ fromHighlighter: vi.fn(() => vi.fn()) }))
 vi.mock('@shikijs/markdown-it/async', () => ({ fromAsyncCodeToHtml: vi.fn(() => vi.fn()) }))

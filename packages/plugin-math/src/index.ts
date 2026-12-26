@@ -1,5 +1,5 @@
 import type { KatexOptions } from 'katex'
-import type { MarkeditPlugin } from 'markedit'
+import type { MarkeditPlugin } from '@markedits/markedit'
 
 export interface MathPluginOptions {
   /** Enable `$...$` inline math (default `true`). */

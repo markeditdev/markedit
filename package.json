@@ -20,10 +20,10 @@
   "scripts": {
     "dev": "npm run dev -w playground",
     "build": "npm run build:lib && npm run build:plugins && npm run build:playground",
-    "build:lib": "npm run build -w markedit",
+    "build:lib": "npm run build -w @markedits/markedit",
     "build:plugins": "npm run build -w @markedits/plugin-gfm && npm run build -w @markedits/plugin-highlight && npm run build -w @markedits/plugin-math && npm run build -w @markedits/plugin-mermaid && npm run build -w @markedits/plugin-upload && npm run build -w @markedits/plugin-toc",
     "build:playground": "npm run build -w playground",
-    "typecheck": "npm run typecheck -w markedit && npm run typecheck -w playground",
+    "typecheck": "npm run typecheck -w @markedits/markedit && npm run typecheck -w playground",
     "typecheck:plugins": "npm run typecheck -w @markedits/plugin-gfm && npm run typecheck -w @markedits/plugin-highlight && npm run typecheck -w @markedits/plugin-math && npm run typecheck -w @markedits/plugin-mermaid && npm run typecheck -w @markedits/plugin-upload && npm run typecheck -w @markedits/plugin-toc",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",

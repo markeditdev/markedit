@@ -12,18 +12,18 @@ Shiki syntax highlighting for [`markedit`](../../packages/markedit), built for l
 ## Install
 
 ```bash
-npm install markedit @markedits/plugin-highlight
+npm install @markedits/markedit @markedits/plugin-highlight
 ```
 
-`markedit` and `markdown-it` are peer dependencies. `shiki`, `@shikijs/markdown-it` and `markdown-it-async` are dependencies of the plugin.
+`@markedits/markedit` and `markdown-it` are peer dependencies. `shiki`, `@shikijs/markdown-it` and `markdown-it-async` are dependencies of the plugin.
 
 ## Usage (recommended, lazy + Worker-safe)
 
 ```vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { highlightPlugin } from '@markedits/plugin-highlight'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const plugins = [highlightPlugin()]
 </script>
@@ -76,7 +76,7 @@ await setupMarkdownItAsyncHighlight(mdAsync)
 
 ## Exports & tree-shaking
 
-ESM + CJS + `.d.ts`, `sideEffects: false`, peer range `markedit >=0.1.0 <1.0.0`.
+ESM + CJS + `.d.ts`, `sideEffects: false`, peer range `@markedits/markedit >=0.1.0 <1.0.0`.
 
 ## Development
 

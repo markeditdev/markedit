@@ -12,16 +12,16 @@
 ## 安装
 
 ```bash
-npm install markedit @markedits/plugin-upload
+npm install @markedits/markedit @markedits/plugin-upload
 ```
 
 ## 用法
 
 ```vue
 <script setup lang="ts">
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { createXhrUploader, uploadPlugin } from '@markedits/plugin-upload'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const uploader = createXhrUploader({
   url: 'https://api.example.com/upload',

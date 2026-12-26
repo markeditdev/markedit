@@ -2,7 +2,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import MarkdownIt from 'markdown-it'
 import { createMarkdownItAsync } from 'markdown-it-async'
-import type { BlockMountContext, PreviewBlock } from 'markedit'
+import type { BlockMountContext, PreviewBlock } from '@markedits/markedit'
 import {
   HIGHLIGHT_THEME_DARK,
   HIGHLIGHT_THEME_LIGHT,

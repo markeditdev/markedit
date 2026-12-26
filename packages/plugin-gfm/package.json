@@ -35,7 +35,7 @@
   },
   "peerDependencies": {
     "markdown-it": "^14.1.0",
-    "markedit": ">=0.1.0 <1.0.0"
+    "@markedits/markedit": ">=0.1.0 <1.0.0"
   },
   "dependencies": {
     "markdown-it-task-lists": "^2.1.1"
@@ -43,7 +43,7 @@
   "devDependencies": {
     "@types/markdown-it": "^14.1.2",
     "markdown-it": "^14.1.0",
-    "markedit": "0.1.0",
+    "@markedits/markedit": "0.1.0",
     "tsup": "^9.0.0",
     "typescript": "^5.9.0",
     "vitest": "^5.1.2"

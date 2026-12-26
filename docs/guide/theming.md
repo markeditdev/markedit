@@ -1,11 +1,11 @@
 # 主题
 
-markedit 的主题全部由 CSS 变量驱动，默认定义在 `markedit/style.css` 的 `:root` 与 `[data-markedit-theme='dark']` 选择器下。亮暗切换不需要重新解析或重新高亮文档。
+markedit 的主题全部由 CSS 变量驱动，默认定义在 `@markedits/markedit/style.css` 的 `:root` 与 `[data-markedit-theme='dark']` 选择器下。亮暗切换不需要重新解析或重新高亮文档。
 
 ## 运行时切换
 
 ```ts
-import { useTheme } from 'markedit'
+import { useTheme } from '@markedits/markedit'
 
 const { mode, resolved, setMode, toggle } = useTheme()
 
@@ -30,7 +30,7 @@ toggle()           // 在 light 与 dark 之间切换
 
 ```ts
 import { ref } from 'vue'
-import { useTheme } from 'markedit'
+import { useTheme } from '@markedits/markedit'
 
 const root = ref<HTMLElement | null>(null)
 const mode = ref<'light' | 'dark' | 'light'>('auto')

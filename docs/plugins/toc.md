@@ -13,7 +13,7 @@
 ## 安装
 
 ```bash
-npm install markedit @markedits/plugin-toc
+npm install @markedits/markedit @markedits/plugin-toc
 ```
 
 ## 用法
@@ -21,9 +21,9 @@ npm install markedit @markedits/plugin-toc
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { createTocPlugin } from '@markedits/plugin-toc'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const markdown = ref('# Guide\n\n## Install\n\n## Usage')
 const toc = createTocPlugin({ levels: [1, 2, 3], scrollOffset: 64 })

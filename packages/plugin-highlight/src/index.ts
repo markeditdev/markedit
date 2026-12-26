@@ -3,7 +3,7 @@ import { fromAsyncCodeToHtml } from '@shikijs/markdown-it/async'
 import type { MarkdownItAsync } from 'markdown-it-async'
 import type { LanguageRegistration } from 'shiki'
 import type { HighlighterCore, HighlighterGeneric } from 'shiki/core'
-import type { MarkeditPlugin, PreviewBlock } from 'markedit'
+import type { MarkeditPlugin, PreviewBlock } from '@markedits/markedit'
 
 export interface HighlightPluginOptions {
   /** Skip highlighting sources longer than this many characters. */

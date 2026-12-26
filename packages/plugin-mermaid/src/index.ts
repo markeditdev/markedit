@@ -1,4 +1,4 @@
-import type { MarkeditPlugin, PreviewBlock, ResolvedTheme } from 'markedit'
+import type { MarkeditPlugin, PreviewBlock, ResolvedTheme } from '@markedits/markedit'
 
 export interface MermaidPluginOptions {
   /** Mermaid theme; `'auto'` follows the markedit light/dark theme (default). */

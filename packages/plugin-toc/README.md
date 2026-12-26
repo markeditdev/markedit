@@ -17,19 +17,19 @@ Table of contents plugin for [`markedit`](../../packages/markedit) with preview 
 ## Install
 
 ```bash
-npm install markedit @markedits/plugin-toc
+npm install @markedits/markedit @markedits/plugin-toc
 ```
 
-`markedit` and `vue` are peer dependencies.
+`@markedits/markedit` and `vue` are peer dependencies.
 
 ## Usage
 
 ```vue
 <script setup lang="ts">
 import { computed } from 'vue'
-import { MarkdownEditor } from 'markedit'
+import { MarkdownEditor } from '@markedits/markedit'
 import { createTocPlugin } from '@markedits/plugin-toc'
-import 'markedit/style.css'
+import '@markedits/markedit/style.css'
 
 const toc = createTocPlugin({ levels: [1, 2, 3], scrollOffset: 64 })
 const plugins = [toc]

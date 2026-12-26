@@ -4,7 +4,7 @@
 
 ```ts
 import { createPinia } from 'pinia'
-import { useMarkeditStore } from 'markedit'
+import { useMarkeditStore } from '@markedits/markedit'
 
 const pinia = createPinia()
 app.use(pinia)
@@ -41,7 +41,7 @@ store.setMarkdown('# Hello')
 
 ```vue
 <script setup lang="ts">
-import { useMarkeditStore } from 'markedit'
+import { useMarkeditStore } from '@markedits/markedit'
 
 const store = useMarkeditStore()
 </script>

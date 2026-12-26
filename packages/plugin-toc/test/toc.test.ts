@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { describe, expect, it } from 'vitest'
-import type { PreviewBlock, PreviewContext, ScrollMetrics } from 'markedit'
+import type { PreviewBlock, PreviewContext, ScrollMetrics } from '@markedits/markedit'
 import {
   createTocPlugin,
   decodeHtmlEntities,
