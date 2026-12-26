@@ -506,9 +506,9 @@ const plugins = [
 
 - `exports`：`.` 下同时提供 `types`、`import`（ESM）与 `require`（CJS），并导出 `./package.json`；
 - `main` / `module` / `types` 三字段兼容旧解析器；
-- `files` 只发布 `dist` 与 `README.md`，`sideEffects` 为 `false`（主包为 CSS 例外）；
-- 插件以 `peerDependencies` 声明 `@markedits/markedit: ">=0.1.0 <1.0.0"`（不写死版本），并对用到的 CodeMirror / Vue / markdown-it 声明所需 peer 范围；
-- 作用域包的 `publishConfig.access` 为 `public`。
+- `files` 只发布 `dist`、`README.md` 与 `LICENSE`，`sideEffects` 为 `false`（主包为 CSS 例外）；
+- 插件以 `peerDependencies` 声明 `@markedits/markedit: ">=0.1.1 <1.0.0"`（不写死版本），并对用到的 CodeMirror / Vue / markdown-it 声明所需 peer 范围；
+- 所有包（主包 `@markedits/markedit` 与 `@markedits/plugin-*`）的 `publishConfig.access` 均为 `public`。
 
 发布流程：
 
@@ -522,15 +522,19 @@ npm run version
 # 3. 构建主包、插件包与 playground
 npm run build
 
-# 4. 发布
+# 4. 发布（Changesets 会自动发布所有有变更的包）
 npm run release
-# 作用域包首次发布也可以手动指定 public：
+# 也可以手动逐包发布（均已在 publishConfig 中声明 public）：
+npm publish -w @markedits/markedit --access public
 npm publish -w @markedits/plugin-gfm --access public
-# 主包直接发布：
-npm publish -w @markedits/markedit
+npm publish -w @markedits/plugin-highlight --access public
+npm publish -w @markedits/plugin-math --access public
+npm publish -w @markedits/plugin-mermaid --access public
+npm publish -w @markedits/plugin-upload --access public
+npm publish -w @markedits/plugin-toc --access public
 ```
 
-`@markedits/*` 是作用域包，首次发布若未依赖 `publishConfig.access: public`，npm 会按私有包处理而报错，因此需要 `npm publish --access public`（或确保包内已写明 `publishConfig.access`，两者都在本仓库中配置）。
+> 说明：npm 以「与现有包 `marked-it` 过于相似」为由拒绝发布无 scope 的 `markedit`，因此主包发布为 `@markedits/markedit`，六个插件发布为 `@markedits/plugin-*`。所有包均在 `@markedits` scope 下并声明了 `publishConfig.access: public`。
 
 ## 架构要点
 

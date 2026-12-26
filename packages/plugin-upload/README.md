@@ -1,6 +1,6 @@
 # @markedits/plugin-upload
 
-Drag-and-drop / paste upload plugin for [`markedit`](../../packages/markedit).
+Drag-and-drop / paste upload plugin for [`@markedits/markedit`](https://www.npmjs.com/package/@markedits/markedit).
 
 ## Features
 

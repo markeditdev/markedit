@@ -1,6 +1,6 @@
 # @markedits/plugin-gfm
 
-GitHub Flavored Markdown support for [`markedit`](../../packages/markedit). Tree-shakable, zero side effects, keeps markedit's Worker rendering path active.
+GitHub Flavored Markdown support for [`@markedits/markedit`](https://www.npmjs.com/package/@markedits/markedit). Tree-shakable, zero side effects, keeps markedit's Worker rendering path active.
 
 ## Features
 
@@ -53,7 +53,7 @@ The plugin emits the standard `markdown-it-task-lists` classes (`contains-task-l
 
 - ESM (`dist/index.js`), CJS (`dist/index.cjs`) and TypeScript declarations (`dist/index.d.ts`).
 - `sideEffects: false`; only `gfmPlugin` pulls in `markdown-it-task-lists`.
-- `peerDependencies`: `markedit` uses a range (`>=0.1.0 <1.0.0`), never a hard-coded exact version.
+- `peerDependencies`: `@markedits/markedit` uses a range (`>=0.1.1 <1.0.0`), never a hard-coded exact version.
 
 ## Development
 

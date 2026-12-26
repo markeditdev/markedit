@@ -1,6 +1,6 @@
 {
   "name": "@markedits/plugin-highlight",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shiki syntax highlighting plugin for markedit with lazy, viewport-aware highlighting",
   "type": "module",
   "license": "MIT",
@@ -13,9 +13,19 @@
   "bugs": {
     "url": "https://github.com/markeditdev/markedit/issues"
   },
-  "keywords": ["markedit", "markdown", "shiki", "syntax-highlight"],
+  "keywords": [
+    "markedit",
+    "markdown",
+    "shiki",
+    "syntax-highlight"
+  ],
   "sideEffects": false,
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,14 +37,16 @@
     },
     "./package.json": "./package.json"
   },
-  "publishConfig": { "access": "public" },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap --treeshake --target es2022",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "vitest run"
   },
   "peerDependencies": {
-    "@markedits/markedit": ">=0.1.0 <1.0.0",
+    "@markedits/markedit": ">=0.1.1 <1.0.0",
     "markdown-it": "^14.1.0"
   },
   "dependencies": {
@@ -47,7 +59,7 @@
   "devDependencies": {
     "@types/markdown-it": "^14.1.2",
     "markdown-it": "^14.1.0",
-    "@markedits/markedit": "0.1.0",
+    "@markedits/markedit": "0.1.1",
     "tsup": "^9.0.0",
     "typescript": "^5.9.0",
     "vitest": "^5.1.2"

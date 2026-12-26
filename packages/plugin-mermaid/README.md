@@ -1,6 +1,6 @@
 # @markedits/plugin-mermaid
 
-Mermaid diagram plugin for [`markedit`](../../packages/markedit).
+Mermaid diagram plugin for [`@markedits/markedit`](https://www.npmjs.com/package/@markedits/markedit).
 
 ## Features
 

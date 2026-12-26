@@ -10,14 +10,14 @@
     "typecheck": "vue-tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@markedits/plugin-gfm": "0.1.0",
-    "@markedits/plugin-highlight": "0.1.0",
-    "@markedits/plugin-math": "0.1.0",
-    "@markedits/plugin-mermaid": "0.1.0",
-    "@markedits/plugin-toc": "0.1.0",
-    "@markedits/plugin-upload": "0.1.0",
+    "@markedits/plugin-gfm": "0.1.1",
+    "@markedits/plugin-highlight": "0.1.1",
+    "@markedits/plugin-math": "0.1.1",
+    "@markedits/plugin-mermaid": "0.1.1",
+    "@markedits/plugin-toc": "0.1.1",
+    "@markedits/plugin-upload": "0.1.1",
     "katex": "^0.19.2",
-    "@markedits/markedit": "0.1.0",
+    "@markedits/markedit": "0.1.1",
     "pinia": "^3.0.0",
     "vue": "^3.5.13"
   },

@@ -1,6 +1,6 @@
 # @markedits/plugin-math
 
-KaTeX math plugin for [`markedit`](../../packages/markedit), designed to keep large documents fast.
+KaTeX math plugin for [`@markedits/markedit`](https://www.npmjs.com/package/@markedits/markedit), designed to keep large documents fast.
 
 ## Features
 

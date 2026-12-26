@@ -1,6 +1,6 @@
 # @markedits/plugin-toc
 
-Table of contents plugin for [`markedit`](../../packages/markedit) with preview scroll-spy and virtualized navigation.
+Table of contents plugin for [`@markedits/markedit`](https://www.npmjs.com/package/@markedits/markedit) with preview scroll-spy and virtualized navigation.
 
 ## Features
 

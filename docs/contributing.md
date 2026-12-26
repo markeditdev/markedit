@@ -26,7 +26,7 @@ npm run test:e2e            # 需要本机 Edge 或 Chrome，也可用 PLAYWRIGH
 ## 目录结构
 
 ```
-packages/markedit/            主包 markedit（Vue 3 组件、composables、core、worker、store）
+packages/markedit/            主包 @markedits/markedit（Vue 3 组件、composables、core、worker、store）
 packages/plugin-gfm/          @markedits/plugin-gfm
 packages/plugin-highlight/    @markedits/plugin-highlight
 packages/plugin-math/         @markedits/plugin-math
@@ -35,7 +35,8 @@ packages/plugin-upload/       @markedits/plugin-upload
 packages/plugin-toc/          @markedits/plugin-toc
 playground/                   演示与 E2E 目标应用
 e2e/                          Playwright 端到端测试
-docs/                         VitePress 文档站
+docs/                         VitePress 文档站（部署到 GitHub Pages）
+.github/workflows/            CI（Node 20/22 + E2E）与文档站部署
 scripts/                      性能基准脚本
 ```
 
@@ -67,7 +68,8 @@ npm run release       # 构建并发布
 
 - 除文档、CI、测试等不改变包行为的改动外，对公开 API 的修改都应附带 Changeset。
 - 提交信息建议使用 `feat:`、`fix:`、`docs:`、`test:`、`chore:` 等前缀，并说明影响范围（例如 `feat(plugin-math): ...`）。
-- 发布作用域包时首次需 `npm publish --access public`（Changesets 已通过 `publishConfig.access` 配置），主包 `markedit` 直接 `npm publish`。
+- 主包 `@markedits/markedit` 与插件包 `@markedits/plugin-*` 均在 `@markedits` scope 下，并通过 `publishConfig.access: public` 公开发布（也可显式使用 `npm publish --access public`）。
+- 发布前请确认 `npm run build`、`npm run test:coverage` 与 `npm run test:e2e` 全部通过。
 
 ## Pull Request 检查清单
 

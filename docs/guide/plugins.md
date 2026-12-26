@@ -117,7 +117,7 @@ const lazyPlugin: MarkeditPlugin = {
 - 包名 `@markedits/plugin-<功能名>`，通过 `publishConfig.access = "public"` 公开发布；
 - `exports` 同时提供 `types`、`import`（ESM）与 `require`（CJS），并导出 `./package.json`；
 - `sideEffects: false`，tsup 构建开启 `treeshake`，重依赖通过动态 `import()` 隔离为异步 chunk；
-- 在 `peerDependencies` 中以范围（`"@markedits/markedit": ">=0.1.0 <1.0.0"`）声明宿主版本，而非写死精确版本；
+- 在 `peerDependencies` 中以范围（`"@markedits/markedit": ">=0.1.1 <1.0.0"`）声明宿主版本，而非写死精确版本；
 - 每个包有自己的 README、单元测试与 Changeset 版本号。
 
 ## 渲染器与解析器

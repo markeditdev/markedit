@@ -1,6 +1,6 @@
 # @markedits/plugin-highlight
 
-Shiki syntax highlighting for [`markedit`](../../packages/markedit), built for large documents.
+Shiki syntax highlighting for [`@markedits/markedit`](https://www.npmjs.com/package/@markedits/markedit), built for large documents.
 
 ## Highlights
 
@@ -76,7 +76,7 @@ await setupMarkdownItAsyncHighlight(mdAsync)
 
 ## Exports & tree-shaking
 
-ESM + CJS + `.d.ts`, `sideEffects: false`, peer range `@markedits/markedit >=0.1.0 <1.0.0`.
+ESM + CJS + `.d.ts`, `sideEffects: false`, peer range `@markedits/markedit >=0.1.1 <1.0.0`.
 
 ## Development
 

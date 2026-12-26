@@ -1,6 +1,6 @@
 # 插件总览
 
-markedit 的六个官方插件都是独立 npm 包，按需安装、按需引入，未使用的插件不会进入你的产物。所有插件均提供 ESM + CJS + TypeScript 声明，`sideEffects: false`，并以范围声明 `@markedits/markedit` peer 依赖（`>=0.1.0 <1.0.0`）。
+markedit 的六个官方插件都是独立 npm 包，按需安装、按需引入，未使用的插件不会进入你的产物。所有插件均提供 ESM + CJS + TypeScript 声明，`sideEffects: false`，并以范围声明 `@markedits/markedit` peer 依赖（`>=0.1.1 <1.0.0`）。
 
 | 包 | 功能 | 是否保持 Worker 模式 | 懒加载策略 |
 | --- | --- | --- | --- |

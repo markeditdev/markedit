@@ -1,10 +1,12 @@
 {
   "name": "@markedits/markedit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A Vue 3 Markdown editor with CodeMirror 6, markdown-it, a plugin system and CSS-variable themes",
   "type": "module",
   "license": "MIT",
-  "publishConfig": { "access": "public" },
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/markeditdev/markedit.git",
@@ -25,7 +27,8 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.md"
   ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",

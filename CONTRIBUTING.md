@@ -41,4 +41,4 @@ npm run version
 npm run release
 ```
 
-主包 `markedit` 直接发布；作用域包 `@markedits/plugin-*` 已在 `publishConfig.access` 中声明 `public`（首次也可显式使用 `npm publish --access public`）。各包版本号彼此独立，由 Changesets 管理。
+主包 `@markedits/markedit` 与六个插件包 `@markedits/plugin-*` 均发布在 `@markedits` scope 下，并已在 `publishConfig.access` 中声明 `public`（也可显式使用 `npm publish --access public`）。各包版本号彼此独立，由 Changesets 管理。

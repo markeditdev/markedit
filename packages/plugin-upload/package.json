@@ -1,6 +1,6 @@
 {
   "name": "@markedits/plugin-upload",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Drag and paste file upload plugin for markedit with progress feedback and a CORS-ready XHR uploader",
   "type": "module",
   "license": "MIT",
@@ -13,9 +13,20 @@
   "bugs": {
     "url": "https://github.com/markeditdev/markedit/issues"
   },
-  "keywords": ["markedit", "markdown", "upload", "drag", "paste"],
+  "keywords": [
+    "markedit",
+    "markdown",
+    "upload",
+    "drag",
+    "paste"
+  ],
   "sideEffects": false,
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,7 +38,9 @@
     },
     "./package.json": "./package.json"
   },
-  "publishConfig": { "access": "public" },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap --treeshake --target es2022",
     "typecheck": "tsc --noEmit -p tsconfig.json",
@@ -36,12 +49,12 @@
   "peerDependencies": {
     "@codemirror/state": "^6.0.0",
     "@codemirror/view": "^6.0.0",
-    "@markedits/markedit": ">=0.1.0 <1.0.0"
+    "@markedits/markedit": ">=0.1.1 <1.0.0"
   },
   "devDependencies": {
     "@codemirror/state": "^6.7.0",
     "@codemirror/view": "^6.44.0",
-    "@markedits/markedit": "0.1.0",
+    "@markedits/markedit": "0.1.1",
     "tsup": "^9.0.0",
     "typescript": "^5.9.0",
     "vitest": "^5.1.2"

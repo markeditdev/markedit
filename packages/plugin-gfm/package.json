@@ -1,6 +1,6 @@
 {
   "name": "@markedits/plugin-gfm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "GitHub Flavored Markdown extensions (task lists; tables and strikethrough come from markdown-it core) for markedit",
   "type": "module",
   "license": "MIT",
@@ -13,9 +13,19 @@
   "bugs": {
     "url": "https://github.com/markeditdev/markedit/issues"
   },
-  "keywords": ["markedit", "markdown", "gfm", "task-lists"],
+  "keywords": [
+    "markedit",
+    "markdown",
+    "gfm",
+    "task-lists"
+  ],
   "sideEffects": false,
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,7 +37,9 @@
     },
     "./package.json": "./package.json"
   },
-  "publishConfig": { "access": "public" },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap --treeshake --target es2022",
     "typecheck": "tsc --noEmit -p tsconfig.json",
@@ -35,7 +47,7 @@
   },
   "peerDependencies": {
     "markdown-it": "^14.1.0",
-    "@markedits/markedit": ">=0.1.0 <1.0.0"
+    "@markedits/markedit": ">=0.1.1 <1.0.0"
   },
   "dependencies": {
     "markdown-it-task-lists": "^2.1.1"
@@ -43,7 +55,7 @@
   "devDependencies": {
     "@types/markdown-it": "^14.1.2",
     "markdown-it": "^14.1.0",
-    "@markedits/markedit": "0.1.0",
+    "@markedits/markedit": "0.1.1",
     "tsup": "^9.0.0",
     "typescript": "^5.9.0",
     "vitest": "^5.1.2"
