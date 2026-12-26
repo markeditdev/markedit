@@ -1,0 +1,23 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["vite/client", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "markedit": ["../packages/markedit/src/index.ts"],
+      "@markedits/plugin-gfm": ["../packages/plugin-gfm/src/index.ts"],
+      "@markedits/plugin-highlight": ["../packages/plugin-highlight/src/index.ts"],
+      "@markedits/plugin-math": ["../packages/plugin-math/src/index.ts"],
+      "@markedits/plugin-mermaid": ["../packages/plugin-mermaid/src/index.ts"],
+      "@markedits/plugin-upload": ["../packages/plugin-upload/src/index.ts"],
+      "@markedits/plugin-toc": ["../packages/plugin-toc/src/index.ts"]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.d.ts",
+    "src/**/*.vue",
+    "vite.config.ts",
+    "../packages/plugin-gfm/src/types.d.ts"
+  ]
+}

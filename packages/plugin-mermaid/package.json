@@ -1,0 +1,49 @@
+{
+  "name": "@markedits/plugin-mermaid",
+  "version": "0.1.0",
+  "description": "Mermaid diagram plugin for markedit that dynamically imports mermaid only when a mermaid code block becomes visible",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markeditdev/markedit.git",
+    "directory": "packages/plugin-mermaid"
+  },
+  "homepage": "https://markeditdev.github.io/markedit/plugins/mermaid.html",
+  "bugs": {
+    "url": "https://github.com/markeditdev/markedit/issues"
+  },
+  "keywords": ["markedit", "markdown", "mermaid", "diagram"],
+  "sideEffects": false,
+  "files": ["dist", "README.md", "LICENSE"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap --treeshake --target es2022",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "markedit": ">=0.1.0 <1.0.0"
+  },
+  "dependencies": {
+    "mermaid": "^13.0.0"
+  },
+  "devDependencies": {
+    "markedit": "0.1.0",
+    "mermaid": "^13.0.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

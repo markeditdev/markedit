@@ -1,0 +1,21 @@
+.block {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 10px 0;
+  contain: layout style;
+}
+
+.content {
+  display: flow-root;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+@media (max-width: 720px) {
+  .content {
+    padding: 0 18px;
+  }
+}

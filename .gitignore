@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.local
+.DS_Store
+.vite/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# VitePress
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.eslintcache

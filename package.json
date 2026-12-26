@@ -1,0 +1,60 @@
+{
+  "name": "markedit-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Markedit monorepo: Vue 3 Markdown editor built on CodeMirror 6 and markdown-it",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markeditdev/markedit.git"
+  },
+  "homepage": "https://markeditdev.github.io/markedit/",
+  "bugs": {
+    "url": "https://github.com/markeditdev/markedit/issues"
+  },
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "playground"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w playground",
+    "build": "npm run build:lib && npm run build:plugins && npm run build:playground",
+    "build:lib": "npm run build -w markedit",
+    "build:plugins": "npm run build -w @markedits/plugin-gfm && npm run build -w @markedits/plugin-highlight && npm run build -w @markedits/plugin-math && npm run build -w @markedits/plugin-mermaid && npm run build -w @markedits/plugin-upload && npm run build -w @markedits/plugin-toc",
+    "build:playground": "npm run build -w playground",
+    "typecheck": "npm run typecheck -w markedit && npm run typecheck -w playground",
+    "typecheck:plugins": "npm run typecheck -w @markedits/plugin-gfm && npm run typecheck -w @markedits/plugin-highlight && npm run typecheck -w @markedits/plugin-math && npm run typecheck -w @markedits/plugin-mermaid && npm run typecheck -w @markedits/plugin-upload && npm run typecheck -w @markedits/plugin-toc",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "lint": "eslint .",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "npm run build && changeset publish",
+    "preview": "npm run preview -w playground"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.66.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "eslint": "^9.39.4",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^15.15.0",
+    "happy-dom": "^21.0.4",
+    "playwright-core": "^1.66.1",
+    "tsup": "^9.0.0",
+    "typescript-eslint": "^8.77.0",
+    "vitepress": "^1.6.4",
+    "vitest": "^5.1.2"
+  }
+}

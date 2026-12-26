@@ -1,0 +1,18 @@
+@import './tokens.css';
+@import './preview.css';
+
+.markedit,
+.markedit *,
+.markedit *::before,
+.markedit *::after,
+.markedit-preview,
+.markedit-preview *,
+.markedit-preview *::before,
+.markedit-preview *::after {
+  box-sizing: border-box;
+}
+
+.markedit ::selection,
+.markedit-preview ::selection {
+  background: var(--mk-editor-selection);
+}

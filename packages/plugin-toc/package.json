@@ -1,0 +1,48 @@
+{
+  "name": "@markedits/plugin-toc",
+  "version": "0.1.0",
+  "description": "Table of contents plugin for markedit with preview scroll-spy and source-line navigation",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markeditdev/markedit.git",
+    "directory": "packages/plugin-toc"
+  },
+  "homepage": "https://markeditdev.github.io/markedit/plugins/toc.html",
+  "bugs": {
+    "url": "https://github.com/markeditdev/markedit/issues"
+  },
+  "keywords": ["markedit", "markdown", "toc", "outline"],
+  "sideEffects": false,
+  "files": ["dist", "README.md", "LICENSE"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap --treeshake --target es2022",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "markedit": ">=0.1.0 <1.0.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "markedit": "0.1.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.13"
+  }
+}

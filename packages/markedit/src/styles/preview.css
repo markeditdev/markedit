@@ -1,0 +1,203 @@
+/*
+ * Rendered Markdown typography. Global (not CSS Modules) because the HTML is
+ * produced by markdown-it and injected with v-html.
+ */
+
+.markedit-preview-content {
+  color: var(--mk-fg);
+  font-family: var(--mk-font-sans);
+  font-size: 15px;
+  line-height: 1.75;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.markedit-preview-content > :first-child {
+  margin-top: 0;
+}
+
+.markedit-preview-content > :last-child {
+  margin-bottom: 0;
+}
+
+.markedit-preview-content h1,
+.markedit-preview-content h2,
+.markedit-preview-content h3,
+.markedit-preview-content h4,
+.markedit-preview-content h5,
+.markedit-preview-content h6 {
+  margin: 1.6em 0 0.65em;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--mk-fg);
+}
+
+.markedit-preview-content h1 {
+  font-size: 1.9em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--mk-border-muted);
+}
+
+.markedit-preview-content h2 {
+  font-size: 1.45em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--mk-border-muted);
+}
+
+.markedit-preview-content h3 {
+  font-size: 1.2em;
+}
+
+.markedit-preview-content h4 {
+  font-size: 1.05em;
+}
+
+.markedit-preview-content h5 {
+  font-size: 0.95em;
+}
+
+.markedit-preview-content h6 {
+  font-size: 0.9em;
+  color: var(--mk-muted);
+}
+
+.markedit-preview-content p {
+  margin: 0.75em 0;
+}
+
+.markedit-preview-content a {
+  color: var(--mk-link);
+  text-decoration: none;
+}
+
+.markedit-preview-content a:hover {
+  text-decoration: underline;
+}
+
+.markedit-preview-content strong {
+  font-weight: 600;
+}
+
+.markedit-preview-content del {
+  color: var(--mk-muted);
+}
+
+.markedit-preview-content code {
+  font-family: var(--mk-font-mono);
+  font-size: 0.88em;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  background: var(--mk-inline-code-bg);
+}
+
+.markedit-preview-content pre {
+  margin: 1em 0;
+  padding: 14px 16px;
+  overflow: auto;
+  border: 1px solid var(--mk-border-muted);
+  border-radius: var(--mk-radius);
+  background: var(--mk-code-bg);
+  color: var(--mk-code-fg);
+  line-height: 1.6;
+}
+
+.markedit-preview-content pre code {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.86em;
+  white-space: pre;
+}
+
+.markedit-preview-content blockquote {
+  margin: 1em 0;
+  padding: 0.15em 1em;
+  border-left: 3px solid var(--mk-quote-border);
+  color: var(--mk-quote-fg);
+}
+
+.markedit-preview-content blockquote > :first-child {
+  margin-top: 0;
+}
+
+.markedit-preview-content blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.markedit-preview-content ul,
+.markedit-preview-content ol {
+  margin: 0.75em 0;
+  padding-left: 1.6em;
+}
+
+.markedit-preview-content li {
+  margin: 0.3em 0;
+}
+
+.markedit-preview-content li > p {
+  margin: 0.35em 0;
+}
+
+.markedit-preview-content li > ul,
+.markedit-preview-content li > ol {
+  margin: 0.25em 0;
+}
+
+.markedit-preview-content table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  margin: 1em 0;
+  overflow: auto;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.markedit-preview-content th,
+.markedit-preview-content td {
+  padding: 7px 13px;
+  border: 1px solid var(--mk-table-border);
+  text-align: left;
+}
+
+.markedit-preview-content th {
+  font-weight: 600;
+  background: var(--mk-table-header-bg);
+}
+
+.markedit-preview-content tr:nth-child(2n) td {
+  background: var(--mk-table-stripe);
+}
+
+.markedit-preview-content img {
+  max-width: 100%;
+  border-radius: var(--mk-radius-sm);
+}
+
+.markedit-preview-content hr {
+  height: 2px;
+  margin: 1.75em 0;
+  border: 0;
+  background: var(--mk-hr);
+}
+
+.markedit-preview-content kbd {
+  display: inline-block;
+  padding: 0.1em 0.45em;
+  border: 1px solid var(--mk-border);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--mk-toolbar-bg);
+  font-family: var(--mk-font-mono);
+  font-size: 0.82em;
+  line-height: 1.5;
+}
+
+.markedit-preview-content input[type='checkbox'] {
+  margin: 0 0.45em 0 0;
+  vertical-align: middle;
+}
+
+.markedit-preview-content li.task-list-item {
+  list-style: none;
+}

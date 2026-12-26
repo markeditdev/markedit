@@ -1,0 +1,27 @@
+.preview {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: var(--mk-bg);
+  color: var(--mk-fg);
+  font-family: var(--mk-font-sans);
+  overscroll-behavior: contain;
+  overflow-anchor: none;
+}
+
+.sizer {
+  position: relative;
+  width: 100%;
+}
+
+.error {
+  margin: 16px;
+  padding: 12px 14px;
+  border: 1px solid #cf222e;
+  border-radius: var(--mk-radius-sm);
+  background: rgba(207, 34, 46, 0.08);
+  color: #cf222e;
+  font-family: var(--mk-font-mono);
+  font-size: 13px;
+}

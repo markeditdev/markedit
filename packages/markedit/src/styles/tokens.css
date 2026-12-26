@@ -1,0 +1,96 @@
+/*
+ * markedit design tokens.
+ * Themes are plain CSS custom properties keyed by `data-markedit-theme`, so
+ * switching happens at runtime without re-rendering any component.
+ */
+
+:root,
+[data-markedit-theme='light'] {
+  --mk-bg: #ffffff;
+  --mk-surface: #ffffff;
+  --mk-fg: #1f2328;
+  --mk-muted: #59636e;
+  --mk-border: #d1d9e0;
+  --mk-border-muted: #e6eaef;
+  --mk-accent: #0969da;
+  --mk-link: #0969da;
+
+  --mk-toolbar-bg: #f6f8fa;
+  --mk-toolbar-hover: rgba(31, 35, 40, 0.08);
+  --mk-toolbar-active: rgba(31, 35, 40, 0.14);
+
+  --mk-editor-bg: #ffffff;
+  --mk-editor-fg: #1f2328;
+  --mk-editor-gutter-bg: #f6f8fa;
+  --mk-editor-gutter-fg: #8c959f;
+  --mk-editor-active-line: rgba(9, 105, 218, 0.045);
+  --mk-editor-selection: rgba(9, 105, 218, 0.2);
+  --mk-editor-matching-bracket: rgba(9, 105, 218, 0.16);
+  --mk-editor-selection-match: rgba(9, 105, 218, 0.08);
+
+  --mk-code-bg: #f6f8fa;
+  --mk-code-fg: #1f2328;
+  --mk-inline-code-bg: rgba(175, 184, 193, 0.24);
+  --mk-quote-border: #d0d7de;
+  --mk-quote-fg: #59636e;
+  --mk-table-border: #d1d9e0;
+  --mk-table-header-bg: #f6f8fa;
+  --mk-table-stripe: #f6f8fa;
+  --mk-hr: #d8dee4;
+
+  --mk-syntax-heading: #0550ae;
+  --mk-syntax-code: #6639ba;
+  --mk-syntax-meta: #953800;
+  --mk-syntax-list: #cf222e;
+
+  --mk-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
+
+  --mk-font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  --mk-font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+
+  --mk-radius: 8px;
+  --mk-radius-sm: 6px;
+}
+
+[data-markedit-theme='dark'] {
+  --mk-bg: #0d1117;
+  --mk-surface: #161b22;
+  --mk-fg: #e6edf3;
+  --mk-muted: #8b949e;
+  --mk-border: #30363d;
+  --mk-border-muted: #21262d;
+  --mk-accent: #58a6ff;
+  --mk-link: #58a6ff;
+
+  --mk-toolbar-bg: #161b22;
+  --mk-toolbar-hover: rgba(177, 186, 196, 0.12);
+  --mk-toolbar-active: rgba(177, 186, 196, 0.2);
+
+  --mk-editor-bg: #0d1117;
+  --mk-editor-fg: #e6edf3;
+  --mk-editor-gutter-bg: #0d1117;
+  --mk-editor-gutter-fg: #6e7681;
+  --mk-editor-active-line: rgba(88, 166, 255, 0.06);
+  --mk-editor-selection: rgba(56, 139, 253, 0.4);
+  --mk-editor-matching-bracket: rgba(56, 139, 253, 0.3);
+  --mk-editor-selection-match: rgba(56, 139, 253, 0.15);
+
+  --mk-code-bg: #161b22;
+  --mk-code-fg: #e6edf3;
+  --mk-inline-code-bg: rgba(110, 118, 129, 0.4);
+  --mk-quote-border: #3b434b;
+  --mk-quote-fg: #8b949e;
+  --mk-table-border: #30363d;
+  --mk-table-header-bg: #161b22;
+  --mk-table-stripe: #161b22;
+  --mk-hr: #30363d;
+
+  --mk-syntax-heading: #79c0ff;
+  --mk-syntax-code: #d2a8ff;
+  --mk-syntax-meta: #ffa657;
+  --mk-syntax-list: #ff7b72;
+
+  --mk-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
